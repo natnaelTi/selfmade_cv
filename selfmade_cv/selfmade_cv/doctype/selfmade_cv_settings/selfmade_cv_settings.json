@@ -1,0 +1,18 @@
+{
+  "name": "Selfmade CV Settings",
+  "module": "Selfmade CV",
+  "doctype": "DocType",
+  "issingle": 1,
+  "custom": 0,
+  "engine": "InnoDB",
+  "fields": [
+    {"fieldname": "load_sample_data", "fieldtype": "Check", "label": "Load Sample Data", "default": "1", "description": "If checked, sample data will be loaded on installation"},
+    {"fieldname": "section_break_1", "fieldtype": "Section Break", "label": "Actions"},
+    {"fieldname": "regenerate_sample_data", "fieldtype": "Button", "label": "Regenerate Sample Data"},
+    {"fieldname": "purge_sample_data", "fieldtype": "Button", "label": "Purge Sample Data"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1}
+  ],
+  "track_changes": 1
+}

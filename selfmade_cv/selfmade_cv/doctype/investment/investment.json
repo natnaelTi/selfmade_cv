@@ -1,0 +1,29 @@
+{
+  "name": "Investment",
+  "module": "Selfmade CV",
+  "doctype": "DocType",
+  "custom": 0,
+  "engine": "InnoDB",
+  "naming_rule": "By fieldname",
+  "autoname": "field:title",
+  "fields": [
+    {"fieldname": "title", "fieldtype": "Data", "label": "Title", "reqd": 1, "in_list_view": 1},
+    {"fieldname": "type", "fieldtype": "Select", "label": "Type", "options": "\nPrivate\nPublic", "reqd": 1, "in_list_view": 1},
+    {"fieldname": "investment_date", "fieldtype": "Date", "label": "Investment Date", "description": "Date you invested or founded"},
+    {"fieldname": "column_break_1", "fieldtype": "Column Break"},
+    {"fieldname": "logo", "fieldtype": "Attach Image", "label": "Logo"},
+    {"fieldname": "website", "fieldtype": "Data", "label": "Website", "options": "URL"},
+    {"fieldname": "section_break_status", "fieldtype": "Section Break", "label": "Status"},
+    {"fieldname": "is_active", "fieldtype": "Check", "label": "Still Active", "default": "1", "description": "Uncheck if you have exited this investment"},
+    {"fieldname": "exit_date", "fieldtype": "Date", "label": "Exit Date", "depends_on": "eval:!doc.is_active"},
+    {"fieldname": "section_break_1", "fieldtype": "Section Break"},
+    {"fieldname": "description", "fieldtype": "Text", "label": "Description"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Website Manager", "read": 1, "write": 1, "create": 1, "delete": 1}
+  ],
+  "track_changes": 1,
+  "sort_field": "investment_date",
+  "sort_order": "DESC"
+}

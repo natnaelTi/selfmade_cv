@@ -1,0 +1,12 @@
+{
+  "name": "Talent Tag",
+  "module": "Selfmade CV",
+  "doctype": "DocType",
+  "istable": 1,
+  "custom": 0,
+  "engine": "InnoDB",
+  "fields": [
+    {"fieldname": "tag", "fieldtype": "Data", "label": "Tag", "reqd": 1, "in_list_view": 1}
+  ],
+  "permissions": []
+}

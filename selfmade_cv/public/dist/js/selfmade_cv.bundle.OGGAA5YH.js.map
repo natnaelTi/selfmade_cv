@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../apps/selfmade_cv/selfmade_cv/public/js/selfmade_cv.bundle.js"],
+  "sourcesContent": ["// Selfmade CV - Frontend is served as SPA at /cv route\n// This file is a placeholder for Frappe's asset bundler\nconsole.log(\"Selfmade CV loaded\");\n"],
+  "mappings": "MAEA,QAAQ,IAAI,oBAAoB",
+  "names": []
+}

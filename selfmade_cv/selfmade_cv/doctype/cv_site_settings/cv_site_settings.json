@@ -1,0 +1,85 @@
+{
+  "name": "CV Site Settings",
+  "module": "Selfmade CV",
+  "doctype": "DocType",
+  "issingle": 1,
+  "custom": 0,
+  "engine": "InnoDB",
+  "fields": [
+    {"fieldname": "section_branding", "fieldtype": "Section Break", "label": "Branding & URL"},
+    {"fieldname": "site_path", "fieldtype": "Data", "label": "Site URL Path", "description": "URL path for your CV site. Leave empty for root URL (default), or enter a path like 'cv', 'portfolio', 'resume'. Changes require server restart."},
+    {"fieldname": "favicon", "fieldtype": "Attach Image", "label": "Favicon", "description": "Browser tab icon. If empty, owner name initials will be used."},
+    {"fieldname": "column_break_branding", "fieldtype": "Column Break"},
+    {"fieldname": "header_logo", "fieldtype": "Attach Image", "label": "Header Logo (Light Mode)", "description": "Logo displayed in mobile header for light mode. If empty, owner name initials will be used."},
+    {"fieldname": "header_logo_dark", "fieldtype": "Attach Image", "label": "Header Logo (Dark Mode)", "description": "Logo displayed in mobile header for dark mode. Falls back to light mode logo if empty."},
+    
+    {"fieldname": "section_sidebar", "fieldtype": "Section Break", "label": "Sidebar Logo"},
+    {"fieldname": "sidebar_logo", "fieldtype": "Attach Image", "label": "Sidebar Logo (Light Mode)", "description": "Logo displayed at the top of the sidebar for light mode."},
+    {"fieldname": "column_break_sidebar", "fieldtype": "Column Break"},
+    {"fieldname": "sidebar_logo_dark", "fieldtype": "Attach Image", "label": "Sidebar Logo (Dark Mode)", "description": "Logo displayed at the top of the sidebar for dark mode. Falls back to light mode logo if empty."},
+    
+    {"fieldname": "section_profile", "fieldtype": "Section Break", "label": "Profile"},
+    {"fieldname": "profile_picture", "fieldtype": "Attach Image", "label": "Profile Picture (Light Mode)"},
+    {"fieldname": "profile_picture_dark", "fieldtype": "Attach Image", "label": "Profile Picture (Dark Mode)", "description": "Falls back to light mode picture if empty."},
+    {"fieldname": "owner_name", "fieldtype": "Data", "label": "Owner Name", "reqd": 1},
+    {"fieldname": "column_break_profile", "fieldtype": "Column Break"},
+    {"fieldname": "slogan", "fieldtype": "Data", "label": "Slogan"},
+    {"fieldname": "email", "fieldtype": "Data", "label": "Email", "options": "Email"},
+    {"fieldname": "calendly_url", "fieldtype": "Data", "label": "Calendly URL", "options": "URL"},
+    
+    {"fieldname": "section_social", "fieldtype": "Section Break", "label": "Social Links"},
+    {"fieldname": "social_links", "fieldtype": "Table", "label": "Social Links", "options": "CV Social Link", "description": "Add your social media and professional profile links"},
+    
+    {"fieldname": "section_pages", "fieldtype": "Section Break", "label": "Page Visibility"},
+    {"fieldname": "about_enabled", "fieldtype": "Check", "label": "About Page", "default": "1"},
+    {"fieldname": "projects_enabled", "fieldtype": "Check", "label": "Projects Page", "default": "1"},
+    {"fieldname": "writing_enabled", "fieldtype": "Check", "label": "Writing Page", "default": "1"},
+    {"fieldname": "investments_enabled", "fieldtype": "Check", "label": "Investments Page", "default": "1"},
+    {"fieldname": "column_break_pages1", "fieldtype": "Column Break"},
+    {"fieldname": "studio_enabled", "fieldtype": "Check", "label": "Studio Page", "default": "0", "description": "Requires selfmade_artist app"},
+    {"fieldname": "reading_enabled", "fieldtype": "Check", "label": "Reading List Page", "default": "1"},
+    {"fieldname": "aesthetic_goods_enabled", "fieldtype": "Check", "label": "Aesthetic Goods Page", "default": "1"},
+    {"fieldname": "column_break_pages2", "fieldtype": "Column Break"},
+    {"fieldname": "talent_enabled", "fieldtype": "Check", "label": "Talent Page", "default": "1"},
+    {"fieldname": "newsletters_enabled", "fieldtype": "Check", "label": "Newsletters Page", "default": "1"},
+    {"fieldname": "podcasts_enabled", "fieldtype": "Check", "label": "Podcasts Page", "default": "1"},
+    
+    {"fieldname": "section_page_intros", "fieldtype": "Section Break", "label": "Page Introductions", "collapsible": 1},
+    {"fieldname": "about_intro", "fieldtype": "Text Editor", "label": "About Page Intro"},
+    {"fieldname": "projects_intro", "fieldtype": "Text Editor", "label": "Projects Page Intro"},
+    {"fieldname": "writing_intro", "fieldtype": "Text Editor", "label": "Writing Page Intro"},
+    {"fieldname": "investments_intro", "fieldtype": "Text Editor", "label": "Investments Page Intro"},
+    {"fieldname": "reading_intro", "fieldtype": "Text Editor", "label": "Reading List Page Intro"},
+    {"fieldname": "aesthetic_goods_intro", "fieldtype": "Text Editor", "label": "Aesthetic Goods Page Intro"},
+    {"fieldname": "talent_intro", "fieldtype": "Text Editor", "label": "Talent Page Intro"},
+    {"fieldname": "newsletters_intro", "fieldtype": "Text Editor", "label": "Newsletters Page Intro"},
+    {"fieldname": "podcasts_intro", "fieldtype": "Text Editor", "label": "Podcasts Page Intro"},
+    
+    {"fieldname": "section_homepage", "fieldtype": "Section Break", "label": "Homepage Sections"},
+    {"fieldname": "homepage_tip", "fieldtype": "Data", "label": "Navigation Tip Text", "default": "Below are some tips to help you navigate my website."},
+    {"fieldname": "homepage_sections", "fieldtype": "Table", "label": "Homepage Sections", "options": "CV Homepage Section"},
+    
+    {"fieldname": "section_studio", "fieldtype": "Section Break", "label": "Studio Integration", "depends_on": "eval:doc.studio_enabled"},
+    {"fieldname": "studio_artist", "fieldtype": "Link", "label": "Artist", "options": "Artist", "depends_on": "eval:doc.studio_enabled", "description": "Select the artist whose work will be featured"},
+    {"fieldname": "studio_intro", "fieldtype": "Text Editor", "label": "Studio Introduction", "depends_on": "eval:doc.studio_enabled", "description": "Brief intro text shown at the top of the studio page"},
+    {"fieldname": "studio_bio", "fieldtype": "Text Editor", "label": "Artist Bio", "depends_on": "eval:doc.studio_enabled", "description": "Editable artist bio for the CV site (auto-filled from selected artist)"},
+    {"fieldname": "studio_url", "fieldtype": "Data", "label": "Studio Website URL", "options": "URL", "depends_on": "eval:doc.studio_enabled", "description": "Link to full studio website"},
+    
+    {"fieldname": "section_featured", "fieldtype": "Section Break", "label": "Featured Content"},
+    {"fieldname": "featured_post", "fieldtype": "Link", "label": "Featured Blog Post", "options": "Blog Post"},
+    
+    {"fieldname": "section_embeds", "fieldtype": "Section Break", "label": "Social Embeds"},
+    {"fieldname": "linkedin_embed_codes", "fieldtype": "Text", "label": "LinkedIn Embed Codes", "description": "One embed code per line"},
+    {"fieldname": "instagram_embed_codes", "fieldtype": "Text", "label": "Instagram Embed Codes", "description": "One embed code per line"},
+    
+    {"fieldname": "section_updates", "fieldtype": "Section Break", "label": "Updates"},
+    {"fieldname": "update_order", "fieldtype": "Table", "label": "Update Order", "options": "CV Update"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Website Manager", "read": 1, "write": 1}
+  ],
+  "track_changes": 1,
+  "naming_rule": "Expression (old style)",
+  "autoname": "CV Site Settings"
+}

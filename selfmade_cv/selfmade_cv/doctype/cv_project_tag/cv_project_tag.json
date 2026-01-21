@@ -1,0 +1,12 @@
+{
+  "name": "CV Project Tag",
+  "module": "Selfmade CV",
+  "doctype": "DocType",
+  "istable": 1,
+  "custom": 0,
+  "engine": "InnoDB",
+  "fields": [
+    {"fieldname": "tag_name", "fieldtype": "Data", "label": "Tag Name", "reqd": 1, "in_list_view": 1}
+  ],
+  "permissions": []
+}

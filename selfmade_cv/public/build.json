@@ -1,0 +1,8 @@
+{
+  "js/selfmade_cv.bundle.js": [
+    "public/js/selfmade_cv.bundle.js"
+  ],
+  "css/selfmade_cv.bundle.css": [
+    "public/css/selfmade_cv.css"
+  ]
+}

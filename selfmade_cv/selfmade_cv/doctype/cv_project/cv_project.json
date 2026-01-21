@@ -1,0 +1,41 @@
+{
+  "name": "CV Project",
+  "module": "Selfmade CV",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "naming_rule": "By fieldname",
+  "autoname": "field:slug",
+  "field_order": [
+    "title",
+    "slug",
+    "date",
+    "category",
+    "column_break_1",
+    "cover_image",
+    "link",
+    "section_break_1",
+    "description",
+    "section_break_tags",
+    "tags"
+  ],
+  "fields": [
+    {"fieldname": "title", "fieldtype": "Data", "label": "Title", "reqd": 1, "in_list_view": 1},
+    {"fieldname": "slug", "fieldtype": "Data", "label": "Slug", "reqd": 1, "unique": 1, "in_list_view": 1},
+    {"fieldname": "date", "fieldtype": "Date", "label": "Date"},
+    {"fieldname": "category", "fieldtype": "Link", "label": "Category", "options": "CV Project Category", "in_list_view": 1},
+    {"fieldname": "column_break_1", "fieldtype": "Column Break"},
+    {"fieldname": "cover_image", "fieldtype": "Attach Image", "label": "Cover Image"},
+    {"fieldname": "link", "fieldtype": "Data", "label": "Link", "options": "URL"},
+    {"fieldname": "section_break_1", "fieldtype": "Section Break"},
+    {"fieldname": "description", "fieldtype": "Text Editor", "label": "Description"},
+    {"fieldname": "section_break_tags", "fieldtype": "Section Break", "label": "Tags"},
+    {"fieldname": "tags", "fieldtype": "Table", "label": "Tags", "options": "CV Project Tag"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Website Manager", "read": 1, "write": 1, "create": 1, "delete": 1}
+  ],
+  "track_changes": 1,
+  "sort_field": "date",
+  "sort_order": "DESC"
+}

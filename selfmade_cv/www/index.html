@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ owner_name }}{% if slogan %} - {{ slogan }}{% endif %}</title>
+  <meta name="description" content="{{ owner_name }}{% if slogan %} - {{ slogan }}{% endif %}" />
+  <meta property="og:title" content="{{ owner_name }}" />
+  <meta property="og:description" content="{% if slogan %}{{ slogan }}{% else %}Personal portfolio and CV{% endif %}" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="{{ owner_name }}" />
+  <meta name="twitter:description" content="{% if slogan %}{{ slogan }}{% else %}Personal portfolio and CV{% endif %}" />
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Override all Frappe styles -->
+  <style>
+    /* Reset Frappe's styles completely */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    :root {
+      --font-heading: 'Montserrat', system-ui, sans-serif;
+      --font-body: 'Gotham', 'Montserrat', system-ui, sans-serif;
+      --bg-primary: #ffffff;
+      --bg-secondary: #fafafa;
+      --bg-tertiary: #f5f5f5;
+      --bg-elevated: #ffffff;
+      --text-primary: #171717;
+      --text-secondary: #525252;
+      --text-muted: #737373;
+      --border-color: #e5e5e5;
+    }
+    
+    .dark {
+      --bg-primary: #0a0a0a;
+      --bg-secondary: #171717;
+      --bg-tertiary: #262626;
+      --bg-elevated: #1f1f1f;
+      --text-primary: #fafafa;
+      --text-secondary: #a3a3a3;
+      --text-muted: #737373;
+      --border-color: #404040;
+    }
+    
+    html, body {
+      font-family: var(--font-body);
+      background-color: var(--bg-primary) !important;
+      color: var(--text-primary) !important;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    
+    /* Hide Frappe's navbar and footer */
+    .navbar, .web-footer, .footer, header.navbar, footer {
+      display: none !important;
+    }
+    
+    /* Ensure our app takes full viewport */
+    .page-container, .main-section, [data-page-container], .container {
+      max-width: none !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      background-color: var(--bg-primary) !important;
+    }
+    
+    #app-loading {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      font-family: var(--font-body);
+    }
+  </style>
+  
+  <link rel="stylesheet" href="/assets/selfmade_cv/frontend/assets/index.css">
+</head>
+<body>
+  <div id="app">
+    <div id="app-loading">Loading...</div>
+  </div>
+  
+  <script>
+    window.csrf_token = "{{ csrf_token }}";
+    window.cv_base_path = "{{ base_path }}";
+  </script>
+  <script type="module" src="/assets/selfmade_cv/frontend/assets/index.js"></script>
+</body>
+</html>

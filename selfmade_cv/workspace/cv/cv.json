@@ -1,0 +1,136 @@
+{
+  "name": "CV",
+  "doctype": "Workspace",
+  "module": "Selfmade CV",
+  "label": "CV",
+  "icon": "user",
+  "category": "Modules",
+  "is_hidden": 0,
+  "public": 1,
+  "roles": [],
+  "sequence_id": 1,
+  "links": [
+    {
+      "type": "Card Break",
+      "label": "Site Configuration"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "CV Site Settings",
+      "label": "Site Settings",
+      "icon": "settings",
+      "description": "Configure profile, social links, and homepage"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "Selfmade CV Settings",
+      "label": "CV Settings",
+      "icon": "tool",
+      "description": "Sample data management"
+    },
+    {
+      "type": "Card Break",
+      "label": "Content"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "CV Project",
+      "label": "Projects",
+      "icon": "folder",
+      "description": "Manage portfolio projects"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "Blog Post",
+      "label": "Blog Posts",
+      "icon": "edit",
+      "description": "Manage blog posts and articles"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "Career Experience",
+      "label": "Career",
+      "icon": "briefcase",
+      "description": "Manage career experiences"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "Investment",
+      "label": "Investments",
+      "icon": "trending-up",
+      "description": "Manage investment portfolio"
+    },
+    {
+      "type": "Card Break",
+      "label": "Resources"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "Reading List Entry",
+      "label": "Reading List",
+      "icon": "book",
+      "description": "Manage book recommendations"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "Aesthetic Good",
+      "label": "Aesthetic Goods",
+      "icon": "heart",
+      "description": "Manage favorite products"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "Talent Entry",
+      "label": "Talent",
+      "icon": "users",
+      "description": "Manage talent references"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "Newsletter Entry",
+      "label": "Newsletters",
+      "icon": "mail",
+      "description": "Manage newsletter recommendations"
+    },
+    {
+      "type": "Link",
+      "link_type": "DocType",
+      "link_to": "Podcast Entry",
+      "label": "Podcasts",
+      "icon": "mic",
+      "description": "Manage podcast recommendations"
+    }
+  ],
+  "shortcuts": [
+    {
+      "type": "DocType",
+      "link_to": "CV Site Settings",
+      "label": "Site Settings"
+    },
+    {
+      "type": "DocType",
+      "link_to": "CV Project",
+      "label": "Projects"
+    },
+    {
+      "type": "DocType",
+      "link_to": "Blog Post",
+      "label": "Blog Posts"
+    },
+    {
+      "type": "DocType",
+      "link_to": "Career Experience",
+      "label": "Career"
+    }
+  ]
+}
